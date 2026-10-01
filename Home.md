@@ -2,21 +2,37 @@
 
 智能网络代理平台。
 
-本 Wiki 与主仓库中的规范文档保持同步。主仓库是文档源，Wiki 用于阅读与导航。
+This Wiki is synchronized from the main repository documentation. **English is the primary documentation language. Simplified Chinese translations are provided for accessibility.**
 
-## 核心规范
+## Core documentation
 
-- [项目宪章](Constitution)
-- [平台架构](Platform-Architecture)
-- [平台策略](Platform-Strategy)
-- [UI 设计](UI-Design)
-- [产品体验基线](Product-Experience)
-- [账户同步](Account-Sync)
-- [项目进度](Progress)
+### English (primary)
 
-## 同步原则
+- [Constitution](Constitution)
+- [Platform Architecture](Platform-Architecture)
+- [Platform Strategy](Platform-Strategy)
+- [UI Design](UI-Design)
+- [Product Experience](Product-Experience)
+- [Account & Sync](Account-Sync)
+- [Project Progress](Progress)
+- [Documentation Language Policy](Documentation)
 
-- 仅同步明确列入白名单的文档。
-- 不删除 Wiki 中未受本同步器管理的页面。
-- 源文件缺失时同步失败，不生成空页面。
-- 内容未发生变化时不创建无意义提交。
+### 简体中文
+
+- [底层宪级纲领](Constitution-zh-CN)
+- [平台架构](Platform-Architecture-zh-CN)
+- [平台策略](Platform-Strategy-zh-CN)
+- [UI 设计](UI-Design-zh-CN)
+- [产品体验基线](Product-Experience-zh-CN)
+- [账户与同步](Account-Sync-zh-CN)
+- [项目进度](Progress-zh-CN)
+- [文档语言规范](Documentation-zh-CN)
+
+## Sync policy
+
+- English is the normative documentation language.
+- Chinese pages mirror the same architecture and product semantics.
+- Only explicitly managed pages are synchronized.
+- Unmanaged Wiki pages are preserved.
+- Missing source files fail the synchronization.
+- Unchanged content does not create unnecessary commits.
